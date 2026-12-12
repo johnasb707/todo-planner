@@ -1,0 +1,7 @@
+*.sqlite
+*.sqlite-*
+node_modules/
+downloads/
+server/planner-private/*
+!server/planner-private/.htaccess
+

@@ -1,0 +1,1065 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2318553d'/%3E%3Crect x='10' y='14' width='44' height='40' rx='8' fill='%232d855e'/%3E%3Cpath d='M10 25h44M21 10v8M43 10v8' stroke='%23adf0c4' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='m21 39 7 7 15-15' stroke='white' stroke-width='6' fill='none' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/png;base64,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">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Личный список задач с отметками о выполнении и сохранением в браузере.">
+  <script>
+    function preference(name) {
+      try { return localStorage.getItem('planner.' + name); } catch { return null; }
+    }
+    function remember(name, value) {
+      try { localStorage.setItem('planner.' + name, value); } catch {}
+    }
+    document.documentElement.dataset.theme = preference('theme') ||
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+  <title>Список задач</title>
+  <style>
+    /* Hallmark · theme: Dose · genre: modern-minimal · shape: app screen · signature: checklist and live completion */
+    /* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: S, completion is tied directly to this list */
+    :root {
+      --paper: #f6f7f1;
+      --surface: #fff;
+      --ink: #17241d;
+      --muted: #55655b;
+      --line: #e2e8de;
+      --field-line: #bfcbbf;
+      --input-line: #829083;
+      --accent: #20583d;
+      --accent-hover: #174630;
+      --accent-soft: #e5efe4;
+      --progress-bg: #edf3e9;
+      --progress-track: #d7e4d8;
+      --danger: #a3312c;
+      --danger-soft: #fff1ef;
+      --shadow: 0 16px 42px -26px #23382840, 0 2px 6px #23382809;
+      --font-body: "Segoe UI", system-ui, sans-serif;
+      --radius: 12px;
+      --frame: 1096px;
+      --ice: #0867dc;
+      --flake: #98aaf7;
+      --tip: #363b40;
+      --tip-text: #fff;
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --paper: #101714;
+      --surface: #19241f;
+      --ink: #edf5ef;
+      --muted: #b0c2b9;
+      --line: #33463b;
+      --field-line: #50665a;
+      --input-line: #748e80;
+      --accent: #87deb3;
+      --accent-hover: #a4efca;
+      --accent-soft: #274c3a;
+      --progress-bg: #1c3027;
+      --progress-track: #3a5447;
+      --danger: #ffaba6;
+      --danger-soft: #502b29;
+      --ice: #88c6ff;
+      --flake: #e2efff;
+      --shadow: none;
+    }
+    .tools { display: flex; align-items: center; gap: 4px; }
+    .tools .date { margin-inline-end: 8px; }
+    .tool {
+      position: relative; display: grid; place-items: center; width: 40px; height: 40px;
+      color: var(--ink); background: transparent; border: 0; border-radius: 10px;
+    }
+    .tool:hover { background: var(--progress-bg); }
+    #snow-toggle[aria-pressed="true"], #snow-toggle:hover { color: var(--ice); }
+    .tool::after {
+      content: attr(aria-label); position: absolute; top: calc(100% + 8px); right: 0;
+      background: var(--tip); color: var(--tip-text); padding: 8px 12px; font-size: 13px;
+      white-space: nowrap; border-radius: 8px; pointer-events: none; z-index: 4;
+    }
+    .tool::before {
+      content: ""; position: absolute; top: calc(100% + 4px); width: 10px; height: 10px;
+      transform: rotate(45deg); background: var(--tip); z-index: 4; pointer-events: none;
+    }
+    .tool:not(:hover,:focus-visible)::after, .tool:not(:hover,:focus-visible)::before { display: none; }
+    body { isolation: isolate; }
+    #snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1; }
+    [data-theme="dark"] .moon, [data-theme="light"] .sun { display: none; }
+    @media (max-width: 490px) { .tools .date { display: none; } }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.5 var(--font-body);
+    }
+    h1, h2, p { margin: 0; }
+    h1, h2 { min-width: 0; overflow-wrap: break-word; text-wrap: balance; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    :is(button, input):disabled { cursor: not-allowed; opacity: .6; }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .frame { width: min(var(--frame), calc(100% - 48px)); margin-inline: auto; }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: clip;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .icon {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.65;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex: none;
+    }
+
+    .topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
+    .topbar-inner { height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 700; }
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      border-radius: 9px;
+      background: var(--accent);
+      color: var(--surface);
+    }
+    .date { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; }
+    .date .icon { width: 17px; height: 17px; }
+    main { padding-block: 64px 36px; }
+    .overview {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 248px;
+      align-items: center;
+      gap: 28px;
+      margin-bottom: 32px;
+    }
+    h1 { font-size: 55px; line-height: 1.05; letter-spacing: -.055em; font-weight: 750; }
+    .intro p { color: var(--muted); margin-top: 12px; }
+    .progress-card {
+      display: grid;
+      gap: 8px;
+      padding: 16px;
+      background: var(--progress-bg);
+      border: 1px solid var(--progress-track);
+      border-radius: var(--radius);
+    }
+    .progress-heading { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+    .progress-heading h2 { font-size: 14px; font-weight: 650; }
+    .percentage { color: var(--accent); font-size: 24px; line-height: 1; font-weight: 750; font-variant-numeric: tabular-nums; }
+    progress {
+      appearance: none;
+      border: 0;
+      border-radius: 99px;
+      width: 100%;
+      height: 7px;
+      background: var(--progress-track);
+      color: var(--accent);
+    }
+    progress::-webkit-progress-bar { background: var(--progress-track); border-radius: 99px; }
+    progress::-webkit-progress-value { background: var(--accent); border-radius: 99px; }
+    progress::-moz-progress-bar { background: var(--accent); border-radius: 99px; }
+    .progress-caption { color: var(--muted); font-size: 13px; }
+
+    .board { border: 1px solid var(--line); border-radius: 20px; background: var(--surface); box-shadow: var(--shadow); }
+    .composer { padding: 24px 24px 20px; }
+    .composer label { display: block; margin-bottom: 8px; font-size: 14px; font-weight: 650; }
+    .form-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; }
+    .task-input {
+      min-width: 0;
+      width: 100%;
+      height: 46px;
+      padding: 0 12px;
+      border: 1px solid var(--input-line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .task-input::placeholder { color: var(--muted); }
+    .task-input:hover { border-color: var(--muted); }
+    .task-input[aria-invalid="true"] { border-color: var(--danger); }
+    .add-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding-inline: 16px;
+      min-height: 46px;
+      border: 1px solid var(--accent);
+      border-radius: var(--radius);
+      background: var(--accent);
+      color: var(--surface);
+      font-size: 14px;
+      font-weight: 650;
+    }
+    .add-button:hover { background: var(--accent-hover); }
+    .add-button:active { transform: translateY(1px); }
+    .form-error { margin-top: 8px; color: var(--danger); font-size: 14px; }
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 24px;
+      border-block: 1px solid var(--line);
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 4px; }
+    .filter {
+      min-height: 44px;
+      padding-inline: 12px;
+      border: 0;
+      border-radius: 9px;
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .filter:hover { background: var(--progress-bg); color: var(--ink); }
+    .filter[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-hover); }
+    .filter:active { transform: translateY(1px); }
+    .task-count { white-space: nowrap; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+
+    .empty {
+      min-height: 278px;
+      padding: 36px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .empty-graphic {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 92px;
+      height: 80px;
+      isolation: isolate;
+      margin-bottom: 16px;
+      color: var(--accent);
+    }
+    .empty-graphic::before {
+      content: "";
+      position: absolute;
+      inset: 3px 8px;
+      z-index: -2;
+      border-radius: 50%;
+      background: var(--progress-bg);
+    }
+    .empty-graphic::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      width: 43px;
+      height: 55px;
+      border-radius: 8px;
+      border: 1px solid var(--progress-track);
+      background: var(--accent-soft);
+      transform: translate(6px, 1px) rotate(13deg);
+    }
+    .empty-sheet {
+      display: grid;
+      place-items: center;
+      width: 43px;
+      height: 55px;
+      border: 1px solid var(--field-line);
+      border-radius: 8px;
+      background: var(--surface);
+      transform: translate(-4px, -2px) rotate(-8deg);
+    }
+    .empty-sheet .icon { width: 27px; height: 27px; }
+    .empty h2 { font-size: 20px; letter-spacing: -.02em; }
+    .empty p { margin-top: 4px; max-width: 45ch; color: var(--muted); font-size: 14px; }
+    .tasks { list-style: none; padding: 4px 24px; margin: 0; }
+    .task {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 12px;
+      min-height: 64px;
+    }
+    .task + .task { border-top: 1px solid var(--line); }
+    .task label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 44px;
+      padding-block: 8px;
+      cursor: pointer;
+    }
+    .task input[type="checkbox"] {
+      appearance: none;
+      flex: 0 0 22px;
+      width: 22px;
+      height: 22px;
+      margin: 0;
+      display: grid;
+      place-content: center;
+      border: 1px solid var(--muted);
+      border-radius: 6px;
+      background: var(--surface);
+      cursor: pointer;
+    }
+    .task label:hover input { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+    .task input:checked { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+    .task input:checked::after {
+      content: "";
+      width: 10px;
+      height: 6px;
+      border-bottom: 2px solid currentColor;
+      border-left: 2px solid currentColor;
+      transform: translateY(-1px) rotate(-45deg);
+    }
+    .task-name { overflow-wrap: anywhere; }
+    .task input:checked + .task-name { color: var(--muted); text-decoration: line-through; }
+    .delete {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 0;
+      border-radius: 9px;
+      background: var(--surface);
+      color: var(--muted);
+    }
+    .delete:hover { background: var(--danger-soft); color: var(--danger); }
+    .delete:active { transform: translateY(1px); }
+    .undo {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      border-top: 1px solid var(--line);
+      padding: 4px 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .undo button {
+      min-height: 44px;
+      padding-inline: 8px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--accent);
+      font-weight: 650;
+    }
+    .undo button:hover { background: var(--accent-soft); }
+    .storage-note { display: flex; align-items: center; gap: 8px; margin-top: 16px; color: var(--muted); font-size: 13px; }
+    .storage-note .icon { width: 15px; height: 15px; }
+    .storage-note.is-warning { color: var(--danger); }
+    .storage-note { flex-wrap: wrap; }
+    .storage-note a { color: var(--accent); }
+    noscript p { padding: 16px 24px; color: var(--danger); }
+
+    .planner { display: grid; grid-template-columns: 308px minmax(0, 1fr); align-items: start; gap: 24px; }
+    .calendar { padding: 16px; }
+    .month-bar, .day-actions { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+    .month-bar h2 { font-size: 17px; }
+    .month-bar h2::first-letter, #selected-date::first-letter { text-transform: uppercase; }
+    .month-bar button, .day-actions button, .days button, .reschedule {
+      border: 0;
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 9px;
+      min-height: 40px;
+      font-size: 14px;
+      padding: 0 8px;
+    }
+    .month-bar button { width: 40px; font-size: 24px; }
+    .week, .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); text-align: center; }
+    .week { font-size: 13px; color: var(--muted); margin: 12px 0 4px; }
+    .days button { position: relative; padding: 0; font-variant-numeric: tabular-nums; }
+    .days [aria-current] { box-shadow: inset 0 0 0 1px var(--accent); }
+    .days .scheduled::after {
+      content: "";
+      position: absolute;
+      bottom: 4px;
+      left: calc(50% - 2px);
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+    .day-actions { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
+    .day-actions button { padding: 0 12px; color: var(--accent); font-weight: 600; }
+    .calendar button:hover, .reschedule:hover { background: var(--progress-bg); }
+    .calendar [aria-pressed="true"] { background: var(--accent); color: var(--surface); }
+    .reschedule { display: grid; place-items: center; color: var(--muted); width: 40px; }
+    .task { grid-template-columns: minmax(0, 1fr) auto auto; gap: 4px; }
+    .schedule-editor { grid-column: 1 / -1; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; padding-bottom: 12px; }
+    .schedule-editor input { border: 1px solid var(--input-line); padding: 8px; border-radius: 8px; color: var(--ink); background: var(--surface); }
+    .schedule-editor button { color: var(--accent); }
+    .time-field { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+    .time-field label { margin: 0; color: var(--muted); font-weight: 400; }
+    input[type="time"] { padding: 4px 8px; border: 1px solid var(--input-line); border-radius: 8px; color: var(--ink); background: var(--surface); min-height: 36px; }
+    .task-time { color: var(--accent); font-size: 14px; font-weight: 650; font-variant-numeric: tabular-nums; }
+    .task input:checked ~ .task-name { color: var(--muted); text-decoration: line-through; }
+    .task label { flex-wrap: wrap; }
+    .task-name { flex: 1; min-width: 5ch; }
+    .toolbar { flex-wrap: wrap; }
+    @media (max-width: 880px) {
+      .planner { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      .calendar { padding: 12px 16px; }
+      .day-actions { margin-top: 4px; padding-top: 4px; }
+      .week { margin-top: 4px; }
+      .days button { min-height: 36px; }
+      main { padding-top: 24px; }
+      .overview { margin-bottom: 16px; }
+    }
+    @media (max-width: 620px) {
+      .frame { width: calc(100% - 32px); }
+      .topbar-inner { height: 60px; }
+      main { padding-top: 20px; }
+      .overview { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-bottom: 12px; }
+      .progress-card { padding: 12px 16px; gap: 4px; }
+      .percentage { font-size: 20px; }
+      h1 { font-size: 34px; }
+      .intro p { margin-top: 8px; }
+      .composer { padding: 16px; }
+      .toolbar, .undo { padding-inline: 16px; }
+      .filter { padding-inline: 8px; }
+      .tasks { padding-inline: 16px; }
+      .empty { min-height: 240px; padding-block: 24px; }
+    }
+    @media (max-width: 380px) {
+      .form-row { grid-template-columns: minmax(0, 1fr); }
+      .toolbar { flex-wrap: wrap; gap: 4px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="icon-list" viewBox="0 0 24 24"><path d="m3.5 6.5 1.5 1.5 2.5-3M11 7h9m-16.5 5.5L5 14l2.5-3M11 13h9m-16.5 5.5L5 20l2.5-3M11 19h9"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 4v4m8-4v4M4 10h16"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-delete" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5"/></symbol>
+    <symbol id="icon-device" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <div class="brand">
+        <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#icon-list"/></svg></span>
+        Мои дела
+      </div>
+      <div class="tools">
+      <div class="date" id="date-display" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#icon-calendar"/></svg>
+        <time id="today"></time>
+      </div>
+      <button class="tool" id="snow-toggle" type="button" aria-label="Включить снег" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path id="ray" d="M12 12V1.5M9 3l3 3 3-3"/>
+          <use href="#ray" transform="rotate(60 12 12)"/><use href="#ray" transform="rotate(120 12 12)"/>
+          <use href="#ray" transform="rotate(180 12 12)"/><use href="#ray" transform="rotate(240 12 12)"/>
+          <use href="#ray" transform="rotate(300 12 12)"/>
+        </svg>
+      </button>
+      <button class="tool" id="theme-toggle" type="button" aria-label="Тёмная тема">
+        <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
+        <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+      <!-- account -->
+      </div>
+    </div>
+  </header>
+
+  <canvas id="snow" aria-hidden="true" hidden></canvas>
+  <script>
+    const root = document.documentElement;
+    const themeButton = document.querySelector('#theme-toggle');
+    const snowButton = document.querySelector('#snow-toggle');
+    const canvas = document.querySelector('#snow');
+    const context = canvas.getContext('2d');
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    let flakes = [];
+    let animation;
+    let lastFrame;
+    let snowEnabled = preference('snow') === 'on';
+
+    function paintSnow(now) {
+      const elapsed = Math.min((now - lastFrame) / 1000, 0.05);
+      lastFrame = now;
+      context.clearRect(0, 0, innerWidth, innerHeight);
+      for (const flake of flakes) {
+        flake.y += elapsed * (18 + flake.radius * 8);
+        if (flake.y > innerHeight + 5) flake.y = -5;
+        const x = flake.x + 14 * Math.sin(now / 2100 + flake.phase);
+        context.globalAlpha = flake.opacity;
+        context.beginPath();
+        context.arc(x, flake.y, flake.radius, 0, Math.PI * 2);
+        context.fill();
+      }
+      if (!reducedMotion.matches) animation = requestAnimationFrame(paintSnow);
+    }
+
+    function refreshSnow() {
+      cancelAnimationFrame(animation);
+      snowButton.setAttribute('aria-pressed', String(snowEnabled));
+      snowButton.setAttribute('aria-label', snowEnabled ? 'Выключить снег' : 'Включить снег');
+      canvas.hidden = !snowEnabled;
+      if (!snowEnabled || document.hidden) return;
+      const scale = Math.min(2, devicePixelRatio);
+      canvas.width = innerWidth * scale;
+      canvas.height = innerHeight * scale;
+      context.scale(scale, scale);
+      context.fillStyle = getComputedStyle(root).getPropertyValue('--flake').trim();
+      flakes = Array.from({length: Math.min(180, Math.ceil(innerWidth * innerHeight / 10000))}, () => ({
+        x: Math.random() * innerWidth, y: Math.random() * innerHeight,
+        radius: 1 + Math.random() * 3.5, phase: Math.random() * Math.PI * 2,
+        opacity: 0.16 + Math.random() * 0.24
+      }));
+      lastFrame = performance.now();
+      paintSnow(lastFrame);
+    }
+
+    function updateAppearance() {
+      themeButton.setAttribute('aria-label', root.dataset.theme === 'dark' ? 'Светлая тема' : 'Тёмная тема');
+      refreshSnow();
+    }
+    themeButton.onclick = () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      remember('theme', root.dataset.theme);
+      updateAppearance();
+    };
+    snowButton.onclick = () => {
+      snowEnabled = !snowEnabled;
+      remember('snow', snowEnabled ? 'on' : 'off');
+      refreshSnow();
+    };
+    window.addEventListener('resize', refreshSnow);
+    document.addEventListener('visibilitychange', refreshSnow);
+    reducedMotion.addEventListener('change', refreshSnow);
+    updateAppearance();
+  </script>
+  <main class="frame">
+    <div class="undo" id="import-panel" hidden>
+      <span id="import-info"></span>
+      <button type="button" id="accept-import">Добавить в базу</button>
+      <button type="button" id="cancel-import">Отмена</button>
+    </div>
+    <section class="overview" aria-labelledby="page-title">
+      <div class="intro">
+        <h1 id="page-title">Список задач</h1>
+        <p id="selected-date" aria-live="polite"></p>
+      </div>
+      <div class="progress-card">
+        <div class="progress-heading">
+          <h2 id="progress-label">Выполнение</h2>
+          <output class="percentage" id="percentage" aria-hidden="true">0%</output>
+        </div>
+        <progress id="progress" value="0" max="1" aria-labelledby="progress-label"></progress>
+        <p class="progress-caption" id="progress-caption">Выполнено 0 из 0</p>
+      </div>
+    </section>
+
+    <div class="planner">
+    <aside class="board calendar" aria-label="Календарь" hidden>
+      <div class="month-bar">
+        <button type="button" id="previous" aria-label="Предыдущий месяц">‹</button>
+        <h2 id="month" aria-live="polite"></h2>
+        <button type="button" id="next" aria-label="Следующий месяц">›</button>
+      </div>
+      <div class="week" aria-hidden="true"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
+      <div class="days" id="days"></div>
+      <div class="day-actions">
+        <button id="go-today" type="button">Сегодня</button>
+        <button id="undated" type="button">Без даты</button>
+      </div>
+    </aside>
+    <section class="board" aria-label="Управление задачами">
+      <form class="composer" id="task-form" hidden>
+        <label id="new-task-label" for="task-input">Новая задача</label>
+        <div class="form-row">
+          <input class="task-input" id="task-input" type="text" maxlength="240" autocomplete="off" placeholder="Что нужно сделать?">
+          <button class="add-button" type="submit"><svg class="icon" aria-hidden="true"><use href="#icon-plus"/></svg>Добавить</button>
+        </div>
+        <div class="time-field">
+          <label for="task-time">Время (по желанию)</label>
+          <input type="time" id="task-time">
+        </div>
+        <p class="form-error" id="form-error" hidden>Введите название задачи.</p>
+      </form>
+
+      <div class="toolbar" id="toolbar" hidden>
+        <div class="filters" role="group" aria-label="Показать задачи">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter" type="button" data-filter="active" aria-pressed="false">Активные</button>
+          <button class="filter" type="button" data-filter="completed" aria-pressed="false">Выполненные</button>
+        </div>
+        <span class="task-count" id="task-count">0 задач</span>
+      </div>
+
+      <ul class="tasks" id="tasks" aria-label="Задачи" hidden></ul>
+      <div class="empty" id="empty" hidden>
+        <div class="empty-graphic" aria-hidden="true">
+          <div class="empty-sheet"><svg class="icon"><use href="#icon-list"/></svg></div>
+        </div>
+        <h2 id="empty-title">Пока нет задач</h2>
+        <p id="empty-description">Добавьте первую задачу в поле выше.</p>
+      </div>
+
+      <div class="undo" id="undo" hidden>
+        <span>Задача удалена</span>
+        <button id="undo-button" type="button">Вернуть</button>
+      </div>
+      <noscript><p>Чтобы добавлять задачи, включите JavaScript в браузере.</p></noscript>
+    </section>
+    </div>
+
+    <p class="storage-note" id="storage-note" hidden>
+      <svg class="icon" aria-hidden="true"><use href="#icon-device"/></svg>
+      <span id="storage-text">Задачи сохраняются в этом браузере</span>
+      <a id="transfer" href="http://127.0.0.1:43127/" target="_blank" rel="opener" hidden>Перенести задачи в SQLite</a>
+    </p>
+    <div class="sr-only" id="status" role="status"></div>
+  </main>
+
+  <template id="task-template">
+    <li class="task">
+      <label><input type="checkbox"><time class="task-time" hidden></time><span class="task-name"></span></label>
+      <button class="reschedule" type="button" title="Изменить дату и время" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#icon-calendar"/></svg></button>
+      <button class="delete" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-delete"/></svg></button>
+      <form class="schedule-editor" hidden>
+        <input type="date" min="0001-01-01" max="9999-12-31" aria-label="Дата задачи">
+        <input type="time" aria-label="Время задачи">
+        <button class="filter" type="submit">Сохранить</button>
+        <button class="filter clear-date" type="button">Без даты</button>
+        <button class="filter cancel" type="button">Отмена</button>
+      </form>
+    </li>
+  </template>
+
+  <script>
+    const storageKey = 'todo-list.tasks.v1';
+    const form = document.querySelector('#task-form');
+    const input = document.querySelector('#task-input');
+    const formError = document.querySelector('#form-error');
+    const toolbar = document.querySelector('#toolbar');
+    const filters = [...document.querySelectorAll('.filter')];
+    const list = document.querySelector('#tasks');
+    const template = document.querySelector('#task-template');
+    const empty = document.querySelector('#empty');
+    const emptyTitle = document.querySelector('#empty-title');
+    const emptyDescription = document.querySelector('#empty-description');
+    const progress = document.querySelector('#progress');
+    const percentage = document.querySelector('#percentage');
+    const progressCaption = document.querySelector('#progress-caption');
+    const taskCount = document.querySelector('#task-count');
+    const undo = document.querySelector('#undo');
+    const undoButton = document.querySelector('#undo-button');
+    const storageNote = document.querySelector('#storage-note');
+    const storageText = document.querySelector('#storage-text');
+    const status = document.querySelector('#status');
+    const pluralRules = new Intl.PluralRules('ru');
+    const taskWords = { one: 'задача', few: 'задачи', many: 'задач', other: 'задачи' };
+
+    const timeInput = document.querySelector('#task-time');
+    const days = document.querySelector('#days');
+    const undated = document.querySelector('#undated');
+    const shortDate = new Intl.DateTimeFormat('ru', {day: 'numeric', month: 'long'});
+    const longDate = new Intl.DateTimeFormat('ru', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'});
+    const monthFormat = new Intl.DateTimeFormat('ru', {month: 'long', year: 'numeric'});
+    let todayKey = dateKey(new Date());
+    let selected = dayFromUrl();
+    let month = monthStart(selected || todayKey);
+    let activeFilter = filterFromUrl();
+    let recentlyDeleted = null;
+    const databaseMode = location.protocol !== 'file:';
+    const planner = document.querySelector('.planner');
+    const transfer = document.querySelector('#transfer');
+    let tasks = [];
+    let revision = 0;
+    let committed = [];
+    let committedUndo = null;
+
+    function dateKey(date) {
+      return [String(date.getFullYear()).padStart(4, '0'), String(date.getMonth() + 1).padStart(2, '0'),
+        String(date.getDate()).padStart(2, '0')].join('-');
+    }
+
+    function monthStart(key) {
+      return new Date(key.slice(0, 7) + '-01T12:00');
+    }
+
+    function dayFromUrl() {
+      const day = location.hash.slice(1).split('/')[0];
+      if (day === 'undated') return '';
+      if (/^\d{4}-\d{2}-\d{2}$/.test(day) && dateKey(new Date(day + 'T12:00')) === day) return day;
+      return todayKey;
+    }
+
+    function filterFromUrl() {
+      const filter = location.hash.slice(1).split('/').pop();
+      return filters.some(button => button.dataset.filter === filter) ? filter : 'all';
+    }
+
+    function showStorageError(message) {
+      storageNote.classList.add('is-warning');
+      storageText.textContent = message;
+      status.textContent = storageText.textContent;
+    }
+
+    function savedState() {
+      committed = structuredClone(tasks);
+      committedUndo = structuredClone(recentlyDeleted);
+      storageNote.classList.remove('is-warning');
+      storageText.textContent = databaseMode ? 'Задачи сохранены в SQLite на этом компьютере' : 'Задачи сохраняются в браузере. Для работы с базой запустите Start.cmd.';
+      transfer.hidden = databaseMode || !tasks.length;
+    }
+
+    async function initialize() {
+      storageNote.hidden = false;
+      storageText.textContent = 'Загрузка задач…';
+      planner.inert = true;
+      try {
+        if (databaseMode) {
+          const response = await fetch('/api/tasks');
+          if (!response.ok) throw new Error();
+          const data = await response.json();
+          revision = data.revision;
+          tasks = data.tasks;
+        } else {
+          tasks = JSON.parse(localStorage.getItem(storageKey) ?? '[]');
+        }
+        if (!Array.isArray(tasks) || !tasks.every(task => task && typeof task.text === 'string' && typeof task.completed === 'boolean')) throw new Error();
+        savedState();
+        render();
+        planner.inert = false;
+        if (databaseMode && window.opener) window.opener.postMessage('planner-ready', '*');
+      } catch {
+        showStorageError(databaseMode ? 'Не удалось открыть базу. Запустите Start.cmd и обновите страницу.' : 'Не удалось прочитать задачи в браузере.');
+      }
+    }
+
+    async function saveTasks() {
+      planner.inert = true;
+      try {
+        if (databaseMode) {
+          const response = await fetch('/api/tasks', {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ tasks, revision })
+          });
+          if (!response.ok) throw new Error(String(response.status));
+          revision = (await response.json()).revision;
+        } else {
+          localStorage.setItem(storageKey, JSON.stringify(tasks));
+        }
+        savedState();
+        return true;
+      } catch (error) {
+        tasks = structuredClone(committed);
+        recentlyDeleted = structuredClone(committedUndo);
+        render();
+        showStorageError(error.message === '409' ? 'Список изменился в другой вкладке. Обновите страницу и повторите действие.' : 'Не удалось подтвердить сохранение. Проверьте хранилище и обновите страницу.');
+        return false;
+      } finally {
+        planner.inert = false;
+      }
+    }
+
+    let destination;
+    transfer.onclick = event => {
+      event.preventDefault();
+      destination = window.open(transfer.href, '_blank');
+    };
+    window.addEventListener('message', async event => {
+      if (!databaseMode && destination && event.source === destination &&
+          event.origin === new URL(transfer.href).origin && event.data === 'planner-ready') {
+        destination.postMessage({ importTasks: tasks }, event.origin);
+        destination = null;
+      }
+      if (!databaseMode || !window.opener || event.source !== window.opener ||
+          event.origin !== 'null' || planner.inert || !Array.isArray(event.data?.importTasks)) return;
+      const incoming = event.data.importTasks;
+      const signature = task => JSON.stringify([task.text, task.date || '', task.time || '']);
+      const existing = new Map();
+      for (const task of tasks) existing.set(signature(task), (existing.get(signature(task)) || 0) + 1);
+      const additions = incoming.filter(task => {
+        if (!task || typeof task.text !== 'string') return false;
+        const key = signature(task);
+        if (!existing.get(key)) return true;
+        existing.set(key, existing.get(key) - 1);
+        return false;
+      });
+      if (!additions.length) {
+        storageText.textContent = 'Эти задачи уже есть в базе.';
+        return;
+      }
+      const panel = document.querySelector('#import-panel');
+      panel.hidden = false;
+      planner.inert = true;
+      document.querySelector('#import-info').textContent = 'Новых задач из файла — ' + additions.length;
+      document.querySelector('#cancel-import').onclick = () => {
+        panel.hidden = true;
+        planner.inert = false;
+      };
+      document.querySelector('#accept-import').onclick = async () => {
+        panel.hidden = true;
+        tasks = tasks.concat(additions);
+        if (await saveTasks()) selectDay(additions[0].date || '');
+      };
+    });
+
+    function showFilter(filter) {
+      activeFilter = filter;
+      const url = new URL(location.href);
+      const day = selected === todayKey ? '' : selected || 'undated';
+      url.hash = [day, filter === 'all' ? '' : filter].filter(Boolean).join('/');
+      history.replaceState(null, '', url);
+    }
+
+    function selectDay(key) {
+      selected = key;
+      if (key) month = monthStart(key);
+      showFilter('all');
+      render();
+    }
+
+    function drawCalendar() {
+      document.querySelector('#month').textContent = monthFormat.format(month);
+      const counts = new Map();
+      for (const task of tasks) {
+        const key = task.date || '';
+        counts.set(key, (counts.get(key) || 0) + 1);
+      }
+      undated.textContent = 'Без даты (' + (counts.get('') || 0) + ')';
+      undated.setAttribute('aria-pressed', String(!selected));
+      const buttons = [];
+      const date = new Date(month);
+      while (date.getMonth() === month.getMonth()) {
+        const key = dateKey(date);
+        const button = document.createElement('button');
+        button.textContent = date.getDate();
+        button.dataset.day = key;
+        if (date.getDate() === 1) button.style.gridColumnStart = date.getDay() || 7;
+        if (key === todayKey) button.setAttribute('aria-current', 'date');
+        button.setAttribute('aria-pressed', String(key === selected));
+        const count = counts.get(key) || 0;
+        button.classList.toggle('scheduled', count > 0);
+        button.title = longDate.format(date) + ' — ' + count + ' ' + taskWords[pluralRules.select(count)];
+        button.setAttribute('aria-label', button.title);
+        button.addEventListener('click', () => {
+          selectDay(key);
+          days.querySelector('[aria-pressed="true"]').focus({preventScroll: true});
+        });
+        buttons.push(button);
+        date.setDate(date.getDate() + 1);
+      }
+      days.replaceChildren(...buttons);
+    }
+
+    function changeMonth(offset) {
+      const next = new Date(month);
+      next.setMonth(next.getMonth() + offset);
+      if (next.getFullYear() < 1 || next.getFullYear() > 9999) return;
+      month = next;
+      drawCalendar();
+    }
+
+    document.querySelector('#previous').onclick = () => changeMonth(-1);
+    document.querySelector('#next').onclick = () => changeMonth(1);
+    document.querySelector('#go-today').onclick = () => selectDay(todayKey);
+    undated.onclick = () => selectDay('');
+
+    function matchesFilter(task) {
+      if (activeFilter === 'all') return true;
+      return task.completed === (activeFilter === 'completed');
+    }
+
+    function render(focusTask, focusIndex, focusSelector) {
+      drawCalendar();
+      const day = selected && new Date(selected + 'T12:00');
+      const dayLabel = selected === todayKey ? 'сегодня' : day ? shortDate.format(day) : '';
+      document.querySelector('#selected-date').textContent = day ? longDate.format(day) : 'Задачи без даты';
+      document.querySelector('#new-task-label').textContent = day ? 'Новая задача на ' + dayLabel : 'Новая задача без даты';
+      document.querySelector('#progress-label').textContent = day ? 'За ' + dayLabel : 'Без даты';
+      const scheduled = tasks.filter(task => (task.date || '') === selected);
+      scheduled.sort((a, b) => (a.time || '99:99').localeCompare(b.time || '99:99'));
+      const completed = scheduled.filter(task => task.completed).length;
+      const percent = scheduled.length ? Math.round(completed / scheduled.length * 100) : 0;
+      progress.value = percent / 100;
+      percentage.textContent = percent + '%';
+      progressCaption.textContent = 'Выполнено ' + completed + ' из ' + scheduled.length;
+
+      filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === activeFilter)));
+      const visibleTasks = scheduled.filter(matchesFilter);
+      taskCount.textContent = visibleTasks.length + ' ' + taskWords[pluralRules.select(visibleTasks.length)];
+      const rows = visibleTasks.map(renderTask);
+      list.replaceChildren(...rows);
+      list.hidden = rows.length === 0;
+      empty.hidden = rows.length > 0;
+      undo.hidden = recentlyDeleted === null;
+
+      if (scheduled.length === 0) {
+        emptyTitle.textContent = 'Пока нет задач';
+        emptyDescription.textContent = 'Добавьте первую задачу в поле выше.';
+      } else if (activeFilter === 'completed') {
+        emptyTitle.textContent = 'Нет выполненных задач';
+        emptyDescription.textContent = 'Отмеченные задачи появятся здесь.';
+      } else {
+        emptyTitle.textContent = 'Нет активных задач';
+        emptyDescription.textContent = 'Все задачи из списка выполнены.';
+      }
+
+      if (focusSelector) {
+        const index = visibleTasks.indexOf(focusTask);
+        const row = rows[index === -1 ? Math.min(focusIndex, rows.length - 1) : index];
+        const fallback = focusSelector === '.delete' && recentlyDeleted ? undoButton : input;
+        (row?.querySelector(focusSelector) ?? fallback).focus();
+      }
+    }
+
+    function renderTask(task, index) {
+      const row = template.content.firstElementChild.cloneNode(true);
+      const checkbox = row.querySelector('input');
+      const removeButton = row.querySelector('.delete');
+      const clock = row.querySelector('.task-time');
+      if (task.time) {
+        clock.textContent = task.time;
+        clock.hidden = false;
+      }
+      const edit = row.querySelector('.reschedule');
+      const editor = row.querySelector('.schedule-editor');
+      const dateField = editor.querySelector('[type=date]');
+      const timeField = editor.querySelector('[type=time]');
+      edit.setAttribute('aria-label', 'Изменить дату и время задачи «' + task.text + '»');
+      edit.onclick = () => {
+        editor.hidden = !editor.hidden;
+        edit.setAttribute('aria-expanded', String(!editor.hidden));
+        if (!editor.hidden) {
+          dateField.value = task.date || '';
+          timeField.value = task.time || '';
+          dateField.focus();
+        }
+      };
+      editor.querySelector('.cancel').onclick = () => {
+        edit.click();
+        edit.focus();
+      };
+      editor.querySelector('.clear-date').onclick = () => {
+        dateField.value = '';
+        editor.requestSubmit();
+      };
+      editor.onsubmit = async event => {
+        event.preventDefault();
+        task.date = dateField.value;
+        task.time = timeField.value;
+        status.textContent = 'Дата и время задачи сохранены';
+        if (!await saveTasks()) return;
+        if (task.date !== selected) selectDay(task.date);
+        render(task, index, '.reschedule');
+      };
+      checkbox.checked = task.completed;
+      row.querySelector('.task-name').textContent = task.text;
+      removeButton.setAttribute('aria-label', 'Удалить задачу «' + task.text + '»');
+
+      checkbox.addEventListener('change', async () => {
+        task.completed = checkbox.checked;
+        status.textContent = task.completed ? 'Задача выполнена' : 'Задача снова активна';
+        if (!await saveTasks()) return;
+        render(task, index, 'input');
+      });
+
+      removeButton.addEventListener('click', async () => {
+        const position = tasks.indexOf(task);
+        recentlyDeleted = { task, position };
+        tasks.splice(position, 1);
+        status.textContent = 'Задача удалена';
+        if (!await saveTasks()) return;
+        render(task, index, '.delete');
+      });
+
+      return row;
+    }
+
+    function clearError() {
+      formError.hidden = true;
+      input.removeAttribute('aria-invalid');
+      input.removeAttribute('aria-describedby');
+    }
+
+    input.addEventListener('input', clearError);
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      const value = input.value.trim();
+      if (!value) {
+        formError.hidden = false;
+        input.setAttribute('aria-invalid', 'true');
+        input.setAttribute('aria-describedby', 'form-error');
+        input.focus();
+        return;
+      }
+
+      tasks.unshift({ text: value, completed: false, date: selected, time: timeInput.value });
+      if (!await saveTasks()) return;
+      timeInput.value = '';
+      if (activeFilter === 'completed') showFilter('all');
+      input.value = '';
+      clearError();
+      status.textContent = 'Задача добавлена';
+      render();
+      input.focus();
+    });
+
+    filters.forEach(button => button.addEventListener('click', () => {
+      showFilter(button.dataset.filter);
+      render();
+    }));
+
+    window.addEventListener('hashchange', () => {
+      selected = dayFromUrl();
+      month = monthStart(selected || todayKey);
+      activeFilter = filterFromUrl();
+      render();
+    });
+
+    undoButton.addEventListener('click', async () => {
+      if (!recentlyDeleted) return;
+      const { task, position } = recentlyDeleted;
+      tasks.splice(position, 0, task);
+      recentlyDeleted = null;
+      if (!await saveTasks()) return;
+      if ((task.date || '') !== selected) selectDay(task.date || '');
+      if (!matchesFilter(task)) showFilter('all');
+      status.textContent = 'Задача возвращена в список';
+      render(task, 0, 'input');
+    });
+
+    const today = document.querySelector('#today');
+    function updateToday() {
+      const current = new Date();
+      const changed = todayKey !== dateKey(current);
+      todayKey = dateKey(current);
+      today.dateTime = todayKey;
+      today.textContent = shortDate.format(current);
+      if (changed) {
+        selected = dayFromUrl();
+        month = monthStart(selected || todayKey);
+        render();
+      }
+    }
+    updateToday();
+    window.addEventListener('focus', updateToday);
+    setInterval(updateToday, 30000);
+    document.querySelector('.calendar').hidden = false;
+    document.querySelector('#date-display').hidden = false;
+    form.hidden = false;
+    toolbar.hidden = false;
+    initialize();
+  </script>
+</body>
+</html>
